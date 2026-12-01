@@ -1,0 +1,13 @@
+id,group,value
+P01,Reference,3.0
+P02,Reference,4.0
+P03,Reference,5.0
+P04,Reference,4.0
+P05,Reference,6.0
+P06,Reference,4.0
+P01,Exposed,4.4
+P02,Exposed,4.7
+P03,Exposed,5.3
+P04,Exposed,6.0
+P05,Exposed,6.5
+P06,Exposed,5.8
