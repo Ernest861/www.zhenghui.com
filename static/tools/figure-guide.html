@@ -3,29 +3,289 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>科研绘图指南 · NRLab Tools</title>
-<meta name="description" content="从研究问题和数据结构选择科研图型，学习 Figure 1 研究流程设计，并下载可编辑的英文 PowerPoint 框架。">
+<meta name="description" content="逐图对照数据层、概念层与可视化表达，学习选择统计图、组织 Figure 1 并使用可编辑模板。">
 <link rel="stylesheet" href="/css/nrlab-site-chrome.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;600;700&display=swap">
 <style>
 :root{--ink:#172d2b;--muted:#536762;--green:#11685b;--dark:#173d37;--light:#eaf4f0;--line:#d5e1db;--page:#f7f9f6;--white:#fff;--orange:#a55c31}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--page);font:16px/1.65 "Noto Sans SC",system-ui,sans-serif}a{color:inherit}a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #c57b46;outline-offset:3px}.shell{max-width:1180px;margin:auto;padding:0 28px}.hero{background:#e9f2ee;border-bottom:1px solid var(--line);overflow:hidden}.hero-inner{padding-top:62px;padding-bottom:58px;display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}.eyebrow{font-size:.8rem;letter-spacing:.15em;font-weight:700;color:var(--green);margin:0 0 14px}.hero h1{font-family:"Source Serif 4","Songti SC",serif;font-size:clamp(2.45rem,4vw,3.5rem);line-height:1.17;letter-spacing:-.03em;font-weight:600;margin:0 0 20px}.hero p.lead{max-width:650px;font-size:1.07rem;color:#405c53;margin:0}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.btn{border:1px solid var(--green);border-radius:6px;display:inline-flex;align-items:center;justify-content:center;padding:11px 18px;text-decoration:none;font:inherit;font-weight:700;cursor:pointer}.btn.primary{background:var(--green);color:#fff}.btn.secondary{background:#fff;color:var(--green)}.btn:hover{filter:brightness(.94)}.hero-art{background:#fff;border:1px solid #cddfd5;border-radius:12px;padding:24px;box-shadow:0 15px 38px #183c2c0b}.art-label{display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:.82rem}.art-label strong{color:var(--ink);font-size:1rem}.art-figure{width:100%;height:auto;display:block;margin-top:16px}.art-caption{font-size:.85rem;color:var(--muted);margin:10px 0 0}.section{padding-top:68px}.section-header{display:flex;justify-content:space-between;align-items:end;gap:28px;margin-bottom:25px}.section-header h2{font-family:"Source Serif 4","Songti SC",serif;font-weight:600;line-height:1.25;font-size:clamp(1.9rem,3vw,2.5rem);margin:0}.section-header p{max-width:430px;color:var(--muted);margin:0}.quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.quick{background:#fff;border:1px solid var(--line);border-radius:9px;padding:24px;text-decoration:none;display:block}.quick:hover{border-color:#6ea796}.quick .symbol{color:var(--green);font-size:1.3rem;font-weight:600}.quick h3{margin:12px 0 5px;font-size:1.08rem}.quick p{font-size:.92rem;color:var(--muted);margin:0}.explorer{background:#fff;border:1px solid var(--line);border-radius:12px;display:grid;grid-template-columns:.85fr 1.15fr;overflow:hidden}.explore-form{padding:30px;background:#f2f7f3}.explore-form h3,.result h3{margin:0 0 8px;font-size:1.25rem}.explore-form p{color:var(--muted);font-size:.93rem;margin:0 0 22px}.explore-form label,.study label{display:block;font-weight:700;margin:19px 0 8px;font-size:.94rem}select{appearance:none;width:100%;border:1px solid #aebfb6;border-radius:6px;padding:12px 40px 12px 13px;font:inherit;color:var(--ink);background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23173d37' stroke-width='2'%3E%3Cpath d='m5 7 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 12px center;background-size:18px}.hint{margin:15px 0 0!important;font-size:.84rem!important}.result{padding:30px}.result-label{font-weight:700;font-size:.8rem;color:var(--green);letter-spacing:.05em;margin:0 0 8px}.result-layout{display:grid;grid-template-columns:1fr 180px;gap:18px;align-items:center}.result p{color:var(--muted);margin:0}.result ul{padding-left:1.2em;margin:16px 0 0;color:#344f46}.result li{margin:5px 0}.mini-chart{background:#f5f9f6;border-radius:8px;border:1px solid var(--line);padding:12px}.mini-chart svg{width:100%;display:block}.mini-chart span{display:block;color:var(--muted);font-size:.78rem;text-align:center;margin-top:4px}.figure-panel{border:1px solid var(--line);background:#fff;border-radius:12px;overflow:hidden}.figure-heading{background:#173d37;color:#fff;padding:30px;display:flex;justify-content:space-between;gap:24px;align-items:center}.figure-heading h3{font-size:1.45rem;margin:0 0 4px}.figure-heading p{color:#d7e9df;margin:0}.figure-heading .btn{white-space:nowrap;border-color:#d6e6dc;color:#173d37;background:#fff}.figure-body{padding:30px}.study-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.study label{margin-top:0}.study-result{background:var(--light);border-left:4px solid #458b76;padding:18px 20px;margin-top:20px}.study-result h4{margin:0 0 6px;font-size:1rem}.study-result p{margin:0;color:#38574c}.download-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.download-row a{color:var(--green);font-weight:700;text-underline-offset:3px}.note{color:var(--muted);font-size:.9rem;margin:17px 0 0}.principles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.principle{border-top:2px solid #86a99a;padding:16px 2px}.principle h3{font-size:1rem;margin:0 0 6px}.principle p{margin:0;color:var(--muted);font-size:.92rem}.endnote{margin:38px 0 0;color:var(--muted);font-size:.9rem}.footer{margin-top:72px;padding:25px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.86rem}.footer div{display:flex;justify-content:space-between;gap:20px}.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:12px;background:white;z-index:20;padding:12px}.practice{background:#fff;border:1px solid var(--line);border-radius:12px;padding:30px;display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:start}.practice>div{min-width:0}.practice h3{margin:0 0 8px;font-size:1.1rem}.practice p{margin:0 0 16px;color:var(--muted)}.practice a{color:var(--green);font-weight:700}.practice pre{background:#edf4f0;border-radius:6px;padding:12px;overflow-x:auto;white-space:pre}.practice code{font-size:.88em}.practice figure{margin:0}.practice img{display:block;width:100%;height:auto}.practice figcaption{text-align:center;color:var(--muted);font-size:.88rem}.practice .note{margin-top:18px}@media(max-width:850px){.hero-inner{grid-template-columns:1fr;gap:30px;padding-top:40px}.practice{grid-template-columns:1fr}.hero-art{max-width:560px}.quick-grid{grid-template-columns:1fr}.explorer{grid-template-columns:1fr}.principles{grid-template-columns:1fr}.section-header{display:block}.section-header p{margin-top:12px}.figure-heading{align-items:start;flex-direction:column}}@media(max-width:520px){.shell{padding-left:19px;padding-right:19px}.section{padding-top:50px}.hero-inner{padding-bottom:38px}.explore-form,.result,.figure-body,.figure-heading{padding:22px}.result-layout{grid-template-columns:1fr}.mini-chart{max-width:220px}.study-grid{grid-template-columns:1fr}.footer div{display:block}.footer a{display:block;margin-top:6px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Show one scientific relationship per row, with the three readings aligned. */
+.reading-lesson { margin: clamp(32px, 5vw, 68px) 0; color: var(--ink); scroll-margin-top: 5rem; }
+.reading-lesson h2 { font: 600 clamp(1.75rem, 3.2vw, 2.55rem)/1.25 "Source Serif 4", Georgia, "Songti SC", serif; margin: 0 0 .65rem; }
+.reading-intro { max-width: 48em; color: #455e54; margin: 0 0 1.6rem; }
+.reading-case { border-top: 1px solid #bacdc4; background: white; }
+.reading-case:last-child { border-bottom: 1px solid #bacdc4; }
+.reading-case summary { display: grid; grid-template-columns: 1.25rem 8.2rem 1fr auto; gap: .75rem; align-items: baseline; cursor: pointer; list-style: none; padding: 1.1rem clamp(.8rem, 2.3vw, 1.6rem); }
+.reading-case summary::-webkit-details-marker { display: none; }
+.reading-case summary::before { content: "+"; font: 1.2rem/1.3 Georgia, serif; color: #175e50; }
+.reading-case[open] summary::before { content: "−"; }
+.reading-case summary:hover, .reading-case[open] summary { background: #edf4ef; }
+.reading-case summary:focus-visible { outline: 3px solid #9a602d; outline-offset: -3px; }
+.reading-case summary span, .reading-case summary small { color: #466459; font-size: .86rem; }
+.reading-case summary strong { line-height: 1.4; font-size: 1.1rem; }
+.reading-rows { padding: 0 clamp(.9rem, 2.3vw, 1.6rem); }
+.reading-rows dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0; padding: 1.15rem 0; gap: clamp(1rem, 3vw, 2.6rem); }
+.reading-rows dl + dl { border-top: 1px solid #dbe5df; }
+.reading-rows dt, .plot-reading dt { color: #1f6454; font-size: .83rem; font-weight: 700; margin-bottom: .35rem; }
+.reading-rows dd, .plot-reading dd { margin: 0; line-height: 1.65; }
+.reading-mark { display: block; font-weight: 700; color: #194e40; margin-bottom: .2rem; }
+.reading-source { margin: 0; padding: .5rem clamp(.9rem, 2.3vw, 1.6rem) 1.1rem; font-size: .84rem; color: #52655c; }
+.reading-source a { color: #175e50; text-underline-offset: .2em; }
+@media (max-width: 700px) {
+  .reading-case summary { grid-template-columns: 1.1rem 1fr; align-items: start; gap: .2rem .5rem; }
+  .reading-case summary::before { grid-column: 1; grid-row: 1 / 4; }
+  .reading-case summary > * { grid-column: 2; }
+  .reading-rows dl { grid-template-columns: 1fr; gap: .8rem; }
+  .reading-rows dl + dl { border-top: 2px solid #b9cec3; }
+}
+
+.reading-diagram { display: block; color: #154f42; margin: .1rem 0 .55rem; line-height: 1.4; }
+.reading-diagram > span { display: inline-flex; align-items: stretch; }
+.reading-diagram > span > span, .reading-diagram b { display: inline-block; font-size: .8rem; font-weight: 600; text-align: center; padding: .21rem .38rem; border: 1px solid #83a79a; background: #f3f7f4; }
+.reading-diagram.sequence > span > span + span { position: relative; margin-left: .85rem; }
+.reading-diagram.sequence > span > span + span::before { position: absolute; content: "→"; color: #487869; left: -.89rem; }
+.reading-diagram.branch { display: table; text-align: center; }
+.reading-diagram.branch > span { display: flex; justify-content: center; gap: .35rem; }
+.reading-diagram.branch b { display: table; margin: 0 auto .35rem; background: white; }
+.reading-diagram.branch > span > span { position: relative; }
+.reading-diagram.branch > span > span::before { position: absolute; content: ""; left: 50%; top: -.39rem; height: .32rem; border-left: 1px solid #66897c; }
+.reading-diagram.branch > span { position: relative; }
+.reading-diagram.branch > span::before { content: ""; position: absolute; top: -.36rem; left: 25%; right: 25%; border-top: 1px solid #66897c; }
+.reading-diagram.branch > span:has(>span:nth-child(3))::before { left: 16.66%; right: 16.66%; }
+.reading-diagram.branch > span > span { flex: 1 1 0; white-space: nowrap; }
+
+.hero-art figure { margin: 0; }
+.hero-art .pair-preview { display: block; width: 100%; height: auto; max-height: 240px; }
+.hero-art figcaption { margin-top: .5rem; line-height: 1.55; font-size: .9rem; color: #405c53; }
+.plot-reading { margin: 1.1rem 0 0; display: grid; gap: .65rem; }
+.plot-reading div { display: grid; grid-template-columns: 5.6rem 1fr; gap: .45rem; align-items: baseline; }
+.plot-reading dt { margin: 0; }
+.reading-exercise { margin: .85rem 0 0; max-width: 58em; font-size: .94rem; color: #37534a; }
+
+.reading-flow { display: grid; justify-items: start; gap: .85rem; margin: .15rem 0 .6rem; color: #194e40; font-size: .8rem; }
+.reading-flow > span { display: flex; align-items: center; position: relative; }
+.reading-flow b { display: inline-block; min-width: 5.2em; padding: .15rem .25rem; border: 1px solid #83a79a; background: #f3f7f4; text-align: center; }
+.reading-flow i { font-style: normal; }
+.reading-flow i::before { content: "→"; margin: 0 .35rem; }
+.reading-flow > span + span::before { content: "↓"; position: absolute; bottom: 100%; height: .85rem; line-height: .85rem; left: 2.2em; }
+.section[id], .reading-lesson { scroll-margin-top: 8rem; }
+@media(max-width: 700px) { .section[id], .reading-lesson { scroll-margin-top: 11rem; } }
 </style>
 </head>
 <body class="nrlab-page">
 <a class="skip" href="#main">跳到主要内容</a>
 <div id="nrlab-site-nav" data-active="tools" data-tools-crumb="科研绘图指南"></div><script src="/js/nrlab-site-nav.js" defer></script>
-<header class="hero"><div class="shell hero-inner"><div><p class="eyebrow">NRLAB TOOLS / RESEARCH FIGURES</p><h1>让研究问题，<br>变成一张清楚的图。</h1><p class="lead">从数据结构出发选择图型，梳理 Figure 1 的研究流程。每一步都有可以照着做的提示，帮助你把结果讲清楚。</p><div class="actions"><a class="btn primary" href="#choose">开始选图</a><a class="btn secondary" href="#figure1">制作 Figure 1</a></div></div><div class="hero-art" aria-label="示意图：从数据观察到研究结论"><div class="art-label"><strong>从数据到表达</strong><span>示意 · 虚构数据</span></div><svg class="art-figure" viewBox="0 0 420 200" role="img" aria-label="两组数据点及连接的示意"><rect x="0" y="0" width="420" height="200" rx="8" fill="#f4f8f5"/><path d="M46 25V165H388" stroke="#a8c0b3" fill="none"/><path d="M82 118C123 104 153 113 192 89S268 78 306 62 352 57 374 44" fill="none" stroke="#1b7768" stroke-width="3"/><path d="M82 139C125 130 155 134 192 119S265 110 306 103 350 96 374 91" fill="none" stroke="#b87644" stroke-width="3"/><g fill="#1b7768"><circle cx="82" cy="118" r="5"/><circle cx="192" cy="89" r="5"/><circle cx="306" cy="62" r="5"/><circle cx="374" cy="44" r="5"/></g><g fill="#b87644"><circle cx="82" cy="139" r="5"/><circle cx="192" cy="119" r="5"/><circle cx="306" cy="103" r="5"/><circle cx="374" cy="91" r="5"/></g><text x="48" y="187" font-size="12" fill="#587166">时间 / 测量顺序</text></svg><p class="art-caption">先确定要回答的问题，再决定如何呈现数据。</p></div></div></header>
+<header class="hero"><div class="shell hero-inner">
+  <div><p class="eyebrow">NRLAB TOOLS / 科研绘图指南</p><h1>读懂一张图，<br>再画自己的图。</h1>
+    <p class="lead">一个点数的是什么？一条线连接了谁？从论文实例出发，把数据、研究问题和图形逐一对应。</p>
+    <div class="actions"><a class="btn primary" href="#read-figures">先读四张图</a><a class="btn secondary" href="#choose">用自己的数据选图</a></div>
+  </div>
+  <div class="hero-art"><figure><div class="art-label"><strong>一条线怎样读？</strong><span>6 对虚构观测</span></div>
+    <img class="pair-preview" src="/tools/figure-guide-assets/paired-figure-example.svg" width="360" height="288" alt="配对图。P01 是从左侧最低点 3.0 连到右侧 4.4 的那条线。">
+    <figcaption>P01 在两个条件下分别为 3.0 和 4.4，相差 +1.4 个示例单位。图上两个端点各表示一次观测，连线标识同一个对象。<a href="#practice">查看数据与代码</a></figcaption></figure>
+  </div>
+</div></header>
 <main id="main" class="shell">
-<section class="section" aria-labelledby="start-title"><div class="section-header"><h2 id="start-title">从你手头的任务开始</h2><p>选择一个入口，按提示整理信息、挑选图型，再核对数据和文字。</p></div><div class="quick-grid"><a class="quick" href="#choose"><span class="symbol">◌</span><h3>我有数据，需要选图</h3><p>根据比较、变化或关联，找到适合的图形和输入要求。</p></a><a class="quick" href="#figure1"><span class="symbol">▤</span><h3>我有稿件，需要画流程</h3><p>选择研究类型和测量结构，下载可编辑的 Figure 1 起点。</p></a><a class="quick" href="#review"><span class="symbol">✓</span><h3>我有初稿，需要检查</h3><p>从数据单位、统计和图形表达三方面逐项复核。</p></a></div></section>
-<section class="section" id="choose" aria-labelledby="choose-title"><div class="section-header"><div><p class="eyebrow">CHOOSE A FIGURE</p><h2 id="choose-title">先选问题，再选图</h2></div><p>下面是常见数据情形的起点。根据你的研究设计和分析结果继续调整。</p></div><div class="explorer"><div class="explore-form"><h3>你的数据是什么样的？</h3><p>选择研究问题和观测关系，右侧会给出建议。</p><label for="question">你希望回答什么问题？</label><select id="question"><option value="compare">比较不同组</option><option value="change">观察随时间的变化</option><option value="association">展示变量之间的关系</option><option value="effect">汇总模型效应</option><option value="distribution">展示一个变量的分布</option><option value="category">比较类别人数或比例</option></select><label for="relation">观测之间的关系</label><select id="relation"><option value="independent">不同对象或独立观测</option><option value="paired">同一对象的配对 / 重复观测</option><option value="summary">只有模型或汇总结果</option></select><p class="hint">统计模型、独立单位及误差线的含义应由实际研究决定。</p></div><div class="result" aria-live="polite"><p class="result-label">推荐起点</p><div class="result-layout"><div><h3 id="recommend-title">个体点 + 组汇总</h3><p id="recommend-description">展示每组观测，并叠加与研究问题一致的组汇总。</p></div><div class="mini-chart"><svg id="chart" viewBox="0 0 160 110" role="img" aria-label="推荐图型的示意"><path d="M20 10v78h127" stroke="#a7bcb0" fill="none"/><g fill="#287e6d"><circle cx="48" cy="62" r="4"/><circle cx="56" cy="48" r="4"/><circle cx="64" cy="57" r="4"/><circle cx="105" cy="36" r="4"/><circle cx="113" cy="48" r="4"/><circle cx="121" cy="30" r="4"/></g></svg><span>图形示意 · 非真实数据</span></div></div><ul id="recommend-checks"><li>准备每个观测的组别与数值。</li><li>注明独立单位、样本量和汇总统计。</li></ul></div></div></section>
+<section id="read-figures" class="reading-lesson" aria-labelledby="reading-title">
+  <h2 id="reading-title">先读懂图里的点、框和箭头</h2>
+  <p class="reading-intro">同一张图可以表达几种关系。每次沿一行读三层：数的是谁或什么，要回答什么问题，最后看哪个图形元素承载这个意思。</p>
+
+  <details class="reading-case" open>
+    <summary><span>人体已有数据</span><strong>从筛选人数到训练、测试人数</strong><small>Buch 等</small></summary>
+    <div class="reading-rows">
+      <dl><div><dt>数据层</dt><dd>ABIDE I 和 II 中有 1,031 名自闭症参与者。782 人符合影像标准，其中 299 人具备所需临床测量。</dd></div>
+      <div><dt>概念层</dt><dd>哪些人进入脑与行为的关联分析？每一步的分母是上一步留下的人。</dd></div>
+      <div><dt>可视化表达</dt><dd><span class="reading-flow"><span><b>1,031 人</b><i>未达影像标准</i></span><span><b>782 人</b><i>缺所需临床测量</i></span><span><b>299 人</b></span></span>主线按筛选顺序排列人数框，排除原因从相应步骤侧接。</dd></div></dl>
+      <dl><div><dt>数据层</dt><dd>在这 299 人中，每次用 284 人训练、15 人留出测试；共划分 1,000 次。</dd></div>
+      <div><dt>概念层</dt><dd>哪些人用于拟合，哪些人用于检验？同一人可在多次划分中进入测试集。</dd></div>
+      <div><dt>可视化表达</dt><dd><span class="reading-diagram branch"><b>一次划分</b><span><span>训练 284</span><span>测试 15</span></span></span>同一父节点连到两个用途框；重复次数写在划分处。</dd></div></dl>
+    </div>
+    <p class="reading-source">教学图取自自闭症脑与行为分析。<a href="https://doi.org/10.1038/s41593-023-01259-x">方法及补充图 2 ↗</a></p>
+  </details>
+
+  <details class="reading-case">
+    <summary><span>人体实际采集</span><strong>读出随机分组和随访顺序</strong><small>CaPP3 试验</small></summary>
+    <div class="reading-rows">
+      <dl><div><dt>数据层</dt><dd>1,879 人随机分配至三个剂量组。100、300、600 mg/日组分别有 564、565、750 人。</dd></div>
+      <div><dt>概念层</dt><dd>同一批参与者被分到哪一组？三组互斥，组人数之和等于随机化人数。</dd></div>
+      <div><dt>可视化表达</dt><dd><span class="reading-diagram branch"><b>随机化</b><span><span>100 mg</span><span>300 mg</span><span>600 mg</span></span></span>从随机化节点分出三条箭头。每个终点各标剂量和人数。</dd></div></dl>
+      <dl><div><dt>数据层</dt><dd>0–2 年为盲法阶段；继续用药者在 2–5 年进入开放标签阶段；5 年后仍随访。</dd></div>
+      <div><dt>概念层</dt><dd>用药和观察各持续多久？停止用药的人仍可接受随访。</dd></div>
+      <div><dt>可视化表达</dt><dd><span class="reading-diagram sequence"><span><span>0–2 年</span><span>2–5 年</span><span>5 年后</span></span></span>沿时间顺序放置阶段框，在中段注明继续用药条件，在末段注明随访范围。</dd></div></dl>
+    </div>
+    <p class="reading-source">教学图取自试验流程与随访方法。<a href="https://doi.org/10.1016/S2468-1253(26)00114-7">原文图 1 及方法 ↗</a></p>
+  </details>
+
+  <details class="reading-case">
+    <summary><span>动物实际实验</span><strong>区分同鼠双信号和基因型比较</strong><small>Gao 等</small></summary>
+    <div class="reading-rows">
+      <dl><div><dt>数据层</dt><dd>双信号实验有 10 只小鼠。每只鼠贡献一对数值：30 分钟内的线粒体钙信号峰值和多巴胺信号峰值，均以 z 分数表示。</dd></div>
+      <div><dt>概念层</dt><dd>一只鼠的钙信号峰值越高，它的多巴胺峰值是否也越高？配对发生在同一只鼠内，关联在鼠之间比较。</dd></div>
+      <div><dt>可视化表达</dt><dd><span class="reading-mark">一只鼠 → 一个点 (x, y)</span>横轴是钙信号峰值，纵轴是多巴胺峰值。10 个点表示 10 对观测，拟合线概括它们的关联。</dd></div></dl>
+      <dl><div><dt>数据层</dt><dd>另一项实验按药物分别比较野生型与条件敲除小鼠，每种药物、每种基因型各 7 只；量化指标为 30 分钟多巴胺曲线下面积。</dd></div>
+      <div><dt>概念层</dt><dd>同一药物条件下，两种基因型的多巴胺响应有何差异？这里的比较单位是小鼠。</dd></div>
+      <div><dt>可视化表达</dt><dd><span class="reading-mark">每种药物内：野生型 ｜ 敲除</span>在教学流程图中另起一条实验路径，终点标出比较的两组和曲线下面积。</dd></div></dl>
+    </div>
+    <p class="reading-source">散点对应原文图 3e；第二条路径概括图 3f–h。<a href="https://doi.org/10.1038/s41593-026-02421-x">原文图 3 及图注 ↗</a></p>
+  </details>
+
+  <details class="reading-case">
+    <summary><span>动物已有数据</span><strong>区分模型输入和实测连接</strong><small>Normand 等 · 预印本 v5</small></summary>
+    <div class="reading-rows">
+      <dl><div><dt>数据层</dt><dd>小鼠右侧皮层几何输入包含 7,364 个网格顶点；已有示踪连接数据覆盖 43 个右半球脑区。</dd></div>
+      <div><dt>概念层</dt><dd>几何形状能解释多少连接结构？顶点描述皮层表面，脑区对定义要比较的连接。</dd></div>
+      <div><dt>可视化表达</dt><dd><span class="reading-mark">几何输入 ｜ 示踪输入</span>两条输入路径分别标“顶点”和“脑区”。动物数和注射次数在教学图中留空。</dd></div></dl>
+      <dl><div><dt>数据层</dt><dd>几何模型给出预测连接权重；同一份经验连接数据用于拟合和比较。原图对模型与实测共有的边比较权重。</dd></div>
+      <div><dt>概念层</dt><dd>同一对脑区的预测连接和实测连接有多一致？这里考查模型对已有数据的拟合。</dd></div>
+      <div><dt>可视化表达</dt><dd><span class="reading-mark">一条共有边 → 一个点 (x, y)</span>把同一条边的两种权重放在两轴。点的计数单位是脑区对。</dd></div></dl>
+    </div>
+    <p class="reading-source">图号与数字采用第 5 版预印本的小鼠分析。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12458297/">预印本图 4 及方法 ↗</a></p>
+  </details>
+  <p class="reading-exercise"><strong>换成你的图</strong>　任选一个点、框或箭头，补全这句话：“它对应数据里的____，我用它回答____，读者可以从图上的____看出来。”</p>
+</section>
+<section class="section" aria-labelledby="start-title"><div class="section-header"><h2 id="start-title">从你手头的任务开始</h2><p>读完图例后，把同样的三个问题用到自己的数据、稿件或图稿上。</p></div><div class="quick-grid"><a class="quick" href="#choose"><span class="symbol">◌</span><h3>我有数据，需要选图</h3><p>根据比较、变化或关联，找到适合的图形和输入要求。</p></a><a class="quick" href="#figure1"><span class="symbol">▤</span><h3>我有稿件，需要画流程</h3><p>选择研究类型和测量结构，下载可编辑的 Figure 1 起点。</p></a><a class="quick" href="#review"><span class="symbol">✓</span><h3>我有初稿，需要检查</h3><p>从数据单位、统计和图形表达三方面逐项复核。</p></a></div></section>
+<section class="section" id="choose" aria-labelledby="choose-title"><div class="section-header"><div><p class="eyebrow">CHOOSE A FIGURE</p><h2 id="choose-title">先选问题，再选图</h2></div><p>下面是常见数据情形的起点。根据你的研究设计和分析结果继续调整。</p></div><div class="explorer"><div class="explore-form"><h3>你的数据是什么样的？</h3><p>选择问题和观测关系，查看所需数据、概念和图形编码。</p><label for="question">你希望回答什么问题？</label><select id="question"><option value="compare">比较不同组</option><option value="change">观察随时间的变化</option><option value="association">展示变量之间的关系</option><option value="effect">汇总模型效应</option><option value="distribution">展示一个变量的分布</option><option value="category">比较类别人数或比例</option></select><label for="relation">观测之间的关系</label><select id="relation"><option value="independent">不同对象或独立观测</option><option value="paired">同一对象的配对 / 重复观测</option><option value="summary">只有模型或汇总结果</option></select><p class="hint">统计模型、独立单位及误差线的含义应由实际研究决定。</p></div><div class="result" aria-live="polite"><p class="result-label">推荐起点</p><div class="result-layout"><div><h3 id="recommend-title">个体点 + 组汇总</h3><p id="recommend-description">展示每组观测，并叠加与研究问题一致的组汇总。</p></div><div class="mini-chart"><svg id="chart" viewBox="0 0 160 110" role="img" aria-label="推荐图型的示意"><path d="M20 10v78h127" stroke="#a7bcb0" fill="none"/><g fill="#287e6d"><circle cx="48" cy="62" r="4"/><circle cx="56" cy="48" r="4"/><circle cx="64" cy="57" r="4"/><circle cx="105" cy="36" r="4"/><circle cx="113" cy="48" r="4"/><circle cx="121" cy="30" r="4"/></g><path d="M39 55.7h34M97 38h33" stroke="#95572e" stroke-width="2.5"/></svg><span>教学示意 · 虚构数据</span></div></div><dl class="plot-reading">
+  <div><dt>数据层</dt><dd id="plot-data">每个独立对象的组别与一个观测值。</dd></div>
+  <div><dt>概念层</dt><dd id="plot-concept">各组的观测分布和典型水平有何差异？</dd></div>
+  <div><dt>可视化表达</dt><dd id="plot-encoding">横轴分组，纵轴为数值，每个点代表一个对象；短横线表示组均值。</dd></div></dl>
+<ul id="recommend-checks"><li>准备每个观测的组别与数值。</li><li>注明独立单位、样本量和汇总统计。</li></ul></div></div></section>
 <section class="section" id="practice" aria-labelledby="practice-title"><div class="section-header"><div><p class="eyebrow">TRY AN EXAMPLE</p><h2 id="practice-title">动手练习：画一张配对图</h2></div><p>用 6 对虚构数据，从表格到图走一遍；每条线连接同一对象的两次观测。</p></div><div class="practice"><div><h3>准备数据与代码</h3><p>下载<a href="/tools/figure-guide-assets/paired-figure-example.csv" download>示例数据 CSV</a>和<a href="/tools/figure-guide-assets/paired-figure-example.R" download>绘图代码 R</a>，放在同一个文件夹。表格每行是一条观测，包含对象 <code>id</code>、条件 <code>group</code> 和数值 <code>value</code>；同一对象在两个条件下各一行。</p><h3>在自己电脑上运行</h3><p>安装 <a href="https://cran.r-project.org/">R</a> 后，在终端的该文件夹中，首次安装所需的两个 R 包；先确认终端能运行 <code>Rscript</code>：</p><pre><code>Rscript --vanilla -e 'install.packages(c("ggplot2","svglite"), repos="https://cloud.r-project.org")'</code></pre><p>然后运行下面的命令，生成 <code>paired-figure.svg</code>：</p><pre><code>Rscript --vanilla paired-figure-example.R paired-figure-example.csv paired-figure.svg Reference Exposed "Example units"</code></pre><p>已有同名输出时请先选择新文件名。替换为自己的数据时，同步修改条件名、纵轴名称及单位；数据和图在本机处理。该练习只接受两次完整配对，缺失、重复或非数值记录会提示检查。</p><p class="note">图显示原始观测，重合的点可能遮住彼此；它不计算置信区间或显著性。数值使用 R 双精度，极端数值和精度需要核对。SVG 中含个人坐标，分享前检查数据权限；导入编辑软件后检查文字、图形及投稿尺寸。</p></div><figure><img src="/tools/figure-guide-assets/paired-figure-example.svg" alt="六对虚构数据的配对点和连线，部分左侧点重合"><figcaption>示例结果 · 6 对虚构数据</figcaption></figure></div></section>
 <section class="section" id="figure1" aria-labelledby="figure-title"><div class="section-header"><div><p class="eyebrow">STUDY DESIGN</p><h2 id="figure-title">Figure 1：把研究过程讲清楚</h2></div><p>围绕研究对象、数据获取和分析，选择适合稿件的方法；空白项留待核实。</p></div><div class="figure-panel"><div class="figure-heading"><div><h3>从研究设计到可编辑图稿</h3><p>选择设计和测量方式，查看结构建议。</p></div><a class="btn" href="/tools/figure-guide-assets/figure1-four-types.pptx" download>下载英文 PPTX 框架</a></div><div class="figure-body"><div class="study-grid"><div class="study"><label for="design">研究设计</label><select id="design"><option value="observational">观察性 / 横断面研究</option><option value="trial">随机对照试验</option><option value="review">系统综述 / 元分析</option><option value="casecontrol">病例对照研究</option><option value="unclear">尚未确定</option></select></div><div class="study"><label for="measurement">测量结构</label><select id="measurement"><option value="simple">单次或两次测量</option><option value="repeated">密集重复测量 / 多时点随访</option><option value="unclear">尚未确定</option></select></div></div><div class="study-result" aria-live="polite"><h4 id="flow-title">观察性研究：对象纳入与分析</h4><p id="flow-text">Assessed / Recruited → Included → Analyzed。筛选时排除的对象及原因单列为分支；按实际稿件决定是否显示随访。</p><p id="panel-text" style="margin-top:10px">单次或双次测量可先用 A 纳入流程和 B 数据处理；分析步骤少时不必另加 C。</p></div><div class="download-row"><a href="/tools/figure-guide-assets/figure1-four-types.pptx" download>四类研究 · 宽版 PPTX</a><a href="/tools/figure-guide-assets/figure1-four-types-89mm.pptx" download>四类研究 · 89 mm 单栏 PPTX</a><a href="/tools/figure-guide-assets/study-selection-flow.pptx" download>随机试验 / 系统综述流程 PPTX</a><a href="/tools/figure-guide-assets/case-control-figure1.pptx" download>病例对照 Figure 1 PPTX</a></div><p class="note">四页分别覆盖动物实验、动物已有数据、人体实际采集和人体已有数据。模板中的流程、图标和占位信息须按稿件修改；移动对象后检查箭头和排版。系统综述可参考单独提供的筛选流程；病例对照可使用独立框架，并依据病例、对照的真实来源与设计调整。投稿宽度与字号以目标期刊要求为准。</p></div></div></section>
 <section class="section" id="review" aria-labelledby="review-title"><div class="section-header"><div><p class="eyebrow">BEFORE YOU SHARE</p><h2 id="review-title">完成后，再检查三件事</h2></div><p>清楚的图来自清楚的数据、统计和表达。</p></div><div class="principles"><div class="principle"><h3>数据和单位</h3><p>人数、时间点、排除原因和分母要有来源；区分受试者、动物、细胞与记录。</p></div><div class="principle"><h3>统计和研究设计</h3><p>确认配对关系、模型结果和不确定性。观察性研究、随机试验与系统综述使用对应术语。</p></div><div class="principle"><h3>图形和文字</h3><p>在最终尺寸检查字号、颜色、图注、箭头和重叠；检查文字与形状是否可编辑。</p></div></div><p class="endnote">本页提供选图建议与可编辑框架；真实结果和方法由研究者结合稿件及数据核对。</p></section>
 </main><footer class="footer"><div class="shell"><span>© NRLab · Neuromodulation Research Lab</span><a href="/tools/index.html">返回 Tools</a></div></footer>
 <script>
-const plots={compare:{independent:{title:'个体点 + 组汇总',description:'展示每组观测，并叠加与研究问题一致的组汇总。',checks:['准备每个观测的组别与数值。','注明独立单位、样本量和汇总统计。'],kind:'dots'},paired:{title:'配对点图 / 配对变化图',description:'连接同一对象的观测，保留个体变化。',checks:['准备对象 ID、条件或时间及数值。','检查完整配对数与缺失情况。'],kind:'paired'},summary:{title:'效应量与区间图',description:'展示预先计算的组间差异及其不确定性。',checks:['准备估计值、区间上下限及比较方向。','明确模型、参照组和区间类型。'],kind:'effect'}},change:{independent:{title:'分组时间轨迹',description:'按时间展示各组的观测汇总或模型估计。',checks:['准备真实时间、组别及每个时间点的数值。','注明每个时间点的人数和区间类型。'],kind:'trend'},paired:{title:'个体轨迹 + 汇总趋势',description:'使用同一对象的重复记录观察变化；数据密集时可调整显示方式。',checks:['准备对象 ID、真实时间和数值。','标明缺失和模型估计与观测值的区别。'],kind:'trend'},summary:{title:'模型估计轨迹',description:'按时间展示模型估计及不确定性。',checks:['准备每个时间点的预测值和区间。','注明模型、调整变量与估计含义。'],kind:'trend'}},association:{independent:{title:'散点图',description:'展示两个连续变量的观测关系；需要时叠加合适的模型。',checks:['准备每个观测对应的一对数值。','标明拟合方法并检查极端值。'],kind:'scatter'},paired:{title:'散点图 + 重复测量说明',description:'先展示观测，再按研究设计处理同一对象的相关性。',checks:['准备对象 ID 与成对变量。','区分个人内部关系和个人之间的关系。'],kind:'scatter'},summary:{title:'关联效应与区间图',description:'汇总模型中的关联估计及区间。',checks:['准备效应估计、区间和变量名称。','注明效应单位、参照和调整变量。'],kind:'effect'}},effect:{independent:{title:'森林图 / 效应量图',description:'将不同变量或比较的效应及区间放在同一坐标轴。',checks:['准备估计值、区间上下限及标签。','确认参照线、效应尺度和比较方向。'],kind:'effect'},paired:{title:'配对效应与区间图',description:'展示与配对分析对应的效应估计及不确定性。',checks:['准备配对分析的估计值与区间。','注明变化方向和完整配对人数。'],kind:'effect'},summary:{title:'森林图 / 效应量图',description:'展示多个已计算的效应和区间。',checks:['准备估计值、区间上下限及标签。','确认参照线、效应尺度和比较方向。'],kind:'effect'}},distribution:{independent:{title:'直方图 / 密度图',description:'展示数值的分布形状和集中范围。',checks:['准备每个观测的数值。','注明单位、有效样本量及分箱规则。'],kind:'hist'},paired:{title:'个体变化的分布',description:'先计算每个对象的变化，再展示变化值分布。',checks:['准备对象 ID 和两次观测。','注明变化方向及完整配对分母。'],kind:'hist'},summary:{title:'汇总表或已估计分布',description:'先确认汇总结果能否支持要表达的分布。',checks:['核对现有分位数、频数或模型估计。','没有原始数据时避免虚构个体观测。'],kind:'hist'}},category:{independent:{title:'类别人数 / 比例图',description:'按类别或组别展示人数或比例；有序类别应按实际顺序排列。',checks:['准备类别、人数和每组有效分母，注明缺失处理。','比较比例时注明分子与分母，按研究问题选择区间。'],kind:'categorybars'},paired:{title:'类别转移矩阵 / 配对比例',description:'对同一对象的前后类别，展示各类转移人数或比例。',checks:['准备对象 ID、两次类别和匹配关系。','注明完整配对人数及比例分母，缺失另列。'],kind:'categorymatrix'},summary:{title:'类别比例及区间图',description:'按类别或组别展示已有汇总比例和相应区间。',checks:['准备每类人数、有效分母及已有比例；注明缺失处理。','已有区间时注明估计方法和区间含义。'],kind:'categorybars'}}};
-const art={categorybars:'<g fill="#79aa98"><rect x="31" y="55" width="21" height="33"/><rect x="68" y="34" width="21" height="54"/><rect x="105" y="48" width="21" height="40"/></g>',categorymatrix:'<g stroke="#ffffff" stroke-width="2"><rect x="39" y="21" width="36" height="29" fill="#a6cabe"/><rect x="75" y="21" width="36" height="29" fill="#e2eee6"/><rect x="39" y="50" width="36" height="29" fill="#d2e6db"/><rect x="75" y="50" width="36" height="29" fill="#79aa98"/></g>',dots:'<g fill="#287e6d"><circle cx="48" cy="62" r="4"/><circle cx="56" cy="48" r="4"/><circle cx="64" cy="57" r="4"/><circle cx="105" cy="36" r="4"/><circle cx="113" cy="48" r="4"/><circle cx="121" cy="30" r="4"/></g>',paired:'<g stroke="#74a795" stroke-width="2"><path d="M45 63L112 39M45 49L112 57M45 69L112 45"/></g><g fill="#287e6d"><circle cx="45" cy="63" r="4"/><circle cx="45" cy="49" r="4"/><circle cx="45" cy="69" r="4"/><circle cx="112" cy="39" r="4"/><circle cx="112" cy="57" r="4"/><circle cx="112" cy="45" r="4"/></g>',trend:'<path d="M30 70L65 58 100 47 138 28M30 76L65 68 100 62 138 54" fill="none" stroke="#287e6d" stroke-width="3"/><g fill="#287e6d"><circle cx="30" cy="70" r="3"/><circle cx="65" cy="58" r="3"/><circle cx="100" cy="47" r="3"/><circle cx="138" cy="28" r="3"/></g>',scatter:'<g fill="#287e6d"><circle cx="36" cy="71" r="4"/><circle cx="52" cy="56" r="4"/><circle cx="69" cy="65" r="4"/><circle cx="83" cy="42" r="4"/><circle cx="98" cy="50" r="4"/><circle cx="115" cy="30" r="4"/><circle cx="134" cy="38" r="4"/></g>',effect:'<path d="M80 12V82" stroke="#b4c8bb" stroke-dasharray="4 3"/><g stroke="#287e6d" stroke-width="3"><path d="M50 27h55M66 48h52M40 70h65"/></g><g fill="#287e6d"><circle cx="75" cy="27" r="5"/><circle cx="90" cy="48" r="5"/><circle cx="67" cy="70" r="5"/></g>',hist:'<g fill="#79aa98"><rect x="29" y="65" width="18" height="23"/><rect x="49" y="49" width="18" height="39"/><rect x="69" y="26" width="18" height="62"/><rect x="89" y="39" width="18" height="49"/><rect x="109" y="58" width="18" height="30"/></g>'};
-function showPlot(){const p=plots[document.getElementById('question').value][document.getElementById('relation').value];document.getElementById('recommend-title').textContent=p.title;document.getElementById('recommend-description').textContent=p.description;const list=document.getElementById('recommend-checks');list.replaceChildren(...p.checks.map(c=>{const li=document.createElement('li');li.textContent=c;return li}));document.getElementById('chart').innerHTML='<path d="M20 10v78h127" stroke="#a7bcb0" fill="none"/>'+art[p.kind]}
+const plots={compare:{independent:{title:'个体点 + 组汇总',description:'展示每组观测，并叠加与研究问题一致的组汇总。',checks:['准备每个观测的组别与数值。','注明独立单位、样本量和汇总统计。'],kind:'dots'},paired:{title:'配对点图 / 配对变化图',description:'连接同一对象的观测，保留个体变化。',checks:['准备对象 ID、条件或时间及数值。','检查完整配对数与缺失情况。'],kind:'paired'},summary:{title:'效应量与区间图',description:'展示预先计算的组间差异及其不确定性。',checks:['准备估计值、区间上下限及比较方向。','明确模型、参照组和区间类型。'],kind:'effect'}},change:{independent:{title:'分组时间轨迹',description:'按时间展示各组的观测汇总或模型估计。',checks:['准备真实时间、组别及每个时间点的数值。','注明每个时间点的人数和区间类型。'],kind:'trend'},paired:{title:'个体轨迹 + 汇总趋势',description:'使用同一对象的重复记录观察变化；数据密集时可调整显示方式。',checks:['准备对象 ID、真实时间和数值。','标明缺失和模型估计与观测值的区别。'],kind:'tracks'},summary:{title:'模型估计轨迹',description:'按时间展示模型估计及不确定性。',checks:['准备每个时间点的预测值和区间。','注明模型、调整变量与估计含义。'],kind:'trendci'}},association:{independent:{title:'散点图',description:'展示两个连续变量的观测关系；需要时叠加合适的模型。',checks:['准备每个观测对应的一对数值。','标明拟合方法并检查极端值。'],kind:'scatter'},paired:{title:'散点图 + 重复测量说明',description:'先展示观测，再按研究设计处理同一对象的相关性。',checks:['准备对象 ID 与成对变量。','区分个人内部关系和个人之间的关系。'],kind:'repeatedscatter'},summary:{title:'关联效应与区间图',description:'汇总模型中的关联估计及区间。',checks:['准备效应估计、区间和变量名称。','注明效应单位、参照和调整变量。'],kind:'effect'}},effect:{independent:{title:'森林图 / 效应量图',description:'将不同变量或比较的效应及区间放在同一坐标轴。',checks:['准备估计值、区间上下限及标签。','确认参照线、效应尺度和比较方向。'],kind:'effect'},paired:{title:'配对效应与区间图',description:'展示与配对分析对应的效应估计及不确定性。',checks:['准备配对分析的估计值与区间。','注明变化方向和完整配对人数。'],kind:'effect'},summary:{title:'森林图 / 效应量图',description:'展示多个已计算的效应和区间。',checks:['准备估计值、区间上下限及标签。','确认参照线、效应尺度和比较方向。'],kind:'effect'}},distribution:{independent:{title:'直方图 / 密度图',description:'展示数值的分布形状和集中范围。',checks:['准备每个观测的数值。','注明单位、有效样本量及分箱规则。'],kind:'hist'},paired:{title:'个体变化的分布',description:'先计算每个对象的变化，再展示变化值分布。',checks:['准备对象 ID 和两次观测。','注明变化方向及完整配对分母。'],kind:'hist'},summary:{title:'汇总表或已估计分布',description:'先确认汇总结果能否支持要表达的分布。',checks:['核对现有分位数、频数或模型估计。','没有原始数据时避免虚构个体观测。'],kind:'summarytable'}},category:{independent:{title:'类别人数 / 比例图',description:'按类别或组别展示人数或比例；有序类别应按实际顺序排列。',checks:['准备类别、人数和每组有效分母，注明缺失处理。','比较比例时注明分子与分母，按研究问题选择区间。'],kind:'categorybars'},paired:{title:'类别转移矩阵 / 配对比例',description:'对同一对象的前后类别，展示各类转移人数或比例。',checks:['准备对象 ID、两次类别和匹配关系。','注明完整配对人数及比例分母，缺失另列。'],kind:'categorymatrix'},summary:{title:'类别比例及区间图',description:'按类别或组别展示已有汇总比例和相应区间。',checks:['准备每类人数、有效分母及已有比例；注明缺失处理。','已有区间时注明估计方法和区间含义。'],kind:'proportionci'}}};
+const art={
+tracks:"<g fill=\"none\" stroke=\"#9bbcaf\"><path d=\"M30 66L77 44 131 45M30 75L77 62 131 52M30 48L77 65 131 27\"/></g><path d=\"M30 63L77 57 131 41.3\" fill=\"none\" stroke=\"#175d50\" stroke-width=\"3\"/>",
+trendci:"<g stroke=\"#699b89\" stroke-width=\"2\"><path d=\"M34 52v24M75 37v24M128 17v26\"/></g><path d=\"M34 64L75 49 128 30\" fill=\"none\" stroke=\"#175d50\" stroke-width=\"2\"/><g fill=\"#175d50\"><circle cx=\"34\" cy=\"64\" r=\"3\"/><circle cx=\"75\" cy=\"49\" r=\"3\"/><circle cx=\"128\" cy=\"30\" r=\"3\"/></g>",
+repeatedscatter:"<g fill=\"#287e6d\"><circle cx=\"34\" cy=\"64\" r=\"4\"/><circle cx=\"49\" cy=\"53\" r=\"4\"/><circle cx=\"67\" cy=\"49\" r=\"4\"/></g><g fill=\"none\" stroke=\"#94572f\" stroke-width=\"2\"><rect x=\"76\" y=\"42\" width=\"7\" height=\"7\"/><rect x=\"94\" y=\"36\" width=\"7\" height=\"7\"/><rect x=\"110\" y=\"38\" width=\"7\" height=\"7\"/></g>",
+summarytable:"<g fill=\"#254a3c\" font-size=\"11\"><text x=\"26\" y=\"38\">\u4e2d\u4f4d\u6570</text><text x=\"97\" y=\"38\">4.0</text><text x=\"26\" y=\"62\">\u56db\u5206\u4f4d\u6570</text><text x=\"97\" y=\"62\">3.0, 5.0</text></g><path d=\"M26 46h103\" stroke=\"#a7bcb0\"/>",
+proportionci:"<g stroke=\"#287e6d\" stroke-width=\"2\"><path d=\"M32 27h30M68 48h45M46 70h34\"/></g><g fill=\"#287e6d\"><circle cx=\"46\" cy=\"27\" r=\"4\"/><circle cx=\"90\" cy=\"48\" r=\"4\"/><circle cx=\"64\" cy=\"70\" r=\"4\"/></g>",
+categorybars:'<g fill="#79aa98"><rect x="31" y="55" width="21" height="33"/><rect x="68" y="34" width="21" height="54"/><rect x="105" y="48" width="21" height="40"/></g>',categorymatrix:'<g stroke="#ffffff" stroke-width="2"><rect x="39" y="21" width="36" height="29" fill="#a6cabe"/><rect x="75" y="21" width="36" height="29" fill="#e2eee6"/><rect x="39" y="50" width="36" height="29" fill="#d2e6db"/><rect x="75" y="50" width="36" height="29" fill="#79aa98"/></g><g text-anchor="middle" font-size="12" fill="#173d37"><text x="57" y="40">8</text><text x="93" y="40">1</text><text x="57" y="69">3</text><text x="93" y="69">9</text></g>',dots:'<g fill="#287e6d"><circle cx="48" cy="62" r="4"/><circle cx="56" cy="48" r="4"/><circle cx="64" cy="57" r="4"/><circle cx="105" cy="36" r="4"/><circle cx="113" cy="48" r="4"/><circle cx="121" cy="30" r="4"/></g><path d="M39 55.7h34M97 38h33" stroke="#95572e" stroke-width="2.5"/>',paired:'<g stroke="#74a795" stroke-width="2"><path d="M45 63L112 39M45 49L112 57M45 69L112 45"/></g><g fill="#287e6d"><circle cx="45" cy="63" r="4"/><circle cx="45" cy="49" r="4"/><circle cx="45" cy="69" r="4"/><circle cx="112" cy="39" r="4"/><circle cx="112" cy="57" r="4"/><circle cx="112" cy="45" r="4"/></g>',trend:'<path d="M30 70L65 58 100 47 138 28M30 76L65 68 100 62 138 54" fill="none" stroke="#287e6d" stroke-width="3"/><g fill="#287e6d"><circle cx="30" cy="70" r="3"/><circle cx="65" cy="58" r="3"/><circle cx="100" cy="47" r="3"/><circle cx="138" cy="28" r="3"/></g>',scatter:'<g fill="#287e6d"><circle cx="36" cy="71" r="4"/><circle cx="52" cy="56" r="4"/><circle cx="69" cy="65" r="4"/><circle cx="83" cy="42" r="4"/><circle cx="98" cy="50" r="4"/><circle cx="115" cy="30" r="4"/><circle cx="134" cy="38" r="4"/></g>',effect:'<path d="M80 12V82" stroke="#b4c8bb" stroke-dasharray="4 3"/><g stroke="#287e6d" stroke-width="3"><path d="M50 27h55M66 48h52M40 70h65"/></g><g fill="#287e6d"><circle cx="75" cy="27" r="5"/><circle cx="90" cy="48" r="5"/><circle cx="67" cy="70" r="5"/></g>',hist:'<g fill="#79aa98"><rect x="29" y="65" width="18" height="23"/><rect x="49" y="49" width="18" height="39"/><rect x="69" y="26" width="18" height="62"/><rect x="89" y="39" width="18" height="49"/><rect x="109" y="58" width="18" height="30"/></g>'};
+const plotReadings = {
+  "compare": {
+    "independent": [
+      "每个独立对象的组别与一个观测值。",
+      "各组的观测分布和典型水平有何差异？",
+      "横轴分组，纵轴为数值，每个点代表一个对象；短横线表示组均值。"
+    ],
+    "paired": [
+      "同一对象的 ID、两个条件和各自的数值。",
+      "同一个对象在两种条件间相差多少？",
+      "条件放在横轴，数值放在纵轴，只连接同一 ID 的两个点。"
+    ],
+    "summary": [
+      "组间效应估计、区间上下限、比较方向与效应单位。",
+      "组间差异的大小与不确定性如何？",
+      "每行放一项比较，点为估计，横线为区间；参考线标出该尺度的无效值。"
+    ]
+  },
+  "change": {
+    "independent": [
+      "各时间点独立观测的时间、组别与数值。",
+      "每组的平均水平随时间如何变化？",
+      "用真实时间作横轴；线连接同组各时间点的汇总值。"
+    ],
+    "paired": [
+      "每个对象的 ID、观测时间与数值。",
+      "同一对象的轨迹与整组趋势有何异同？",
+      "细线连接同一 ID 的多次观测，粗线表示同一时间点的组均值。"
+    ],
+    "summary": [
+      "每个时间点的模型预测值及其区间。",
+      "拟合的趋势如何变化，各时点估计有多精确？",
+      "点和连线表示时间特定的估计，竖线表示各时点的区间。"
+    ]
+  },
+  "association": {
+    "independent": [
+      "每个独立观测的一对连续变量值。",
+      "一个变量取不同值时，另一个变量如何分布？",
+      "两个变量各占一轴，每一对数值放一个点。"
+    ],
+    "paired": [
+      "对象 ID、测量时点及每次共同观测的两个变量。",
+      "同一对象内部的关联与对象之间的关联是否一致？",
+      "两轴各放一个变量，每点代表一次观测；用点形标出同一对象的重复记录。"
+    ],
+    "summary": [
+      "模型中每项关联的估计、单位与区间。",
+      "关联的方向、大小和不确定性如何？",
+      "每行对应一个关联估计，点为估计值，横线为区间。"
+    ]
+  },
+  "effect": {
+    "independent": [
+      "每个比较的模型估计、效应尺度和区间上下限。",
+      "哪些比较的估计较大，各有多少不确定性？",
+      "各行使用相容的尺度；点为效应，横线为区间。"
+    ],
+    "paired": [
+      "基于配对分析得到的效应、区间及完整配对数。",
+      "考虑了对象内配对后，效应有多大？",
+      "每行放一项配对效应估计，用点和区间线表示结果。"
+    ],
+    "summary": [
+      "每项模型结果的估计、区间、参照组和标签。",
+      "在同一尺度下，各项估计的位置与精度如何？",
+      "各行标出估计对象，点与横线分别编码效应及其区间。"
+    ]
+  },
+  "distribution": {
+    "independent": [
+      "每个独立观测的数值、单位和有效样本量。",
+      "观测集中在哪里，分布是否对称？",
+      "横轴划分数值区间，柱高表示落入各区间的观测数。"
+    ],
+    "paired": [
+      "每个完整配对的两个数值，以相同方向相减。",
+      "个体内变化主要集中在哪个范围？",
+      "横轴为差值区间，柱高为该区间内的对象数。"
+    ],
+    "summary": [
+      "已有汇总统计，例如中位数与四分位数；记录可用的项目。",
+      "现有摘要能说明哪些位置和离散程度？",
+      "按名称列出已报告的统计量。重建直方图还需要分箱边界与频数。"
+    ]
+  },
+  "category": {
+    "independent": [
+      "各类别人数、组别、每组有效分母与缺失数。",
+      "各组内哪些类别更常见？",
+      "横轴为类别，柱高为人数或比例；图注明确分母。"
+    ],
+    "paired": [
+      "每个对象的 ID、前后类别及配对状态。",
+      "多少人从一种类别变到另一种，多少人留在原类？",
+      "矩阵行是初始类别，列是后续类别；格内标转移人数或比例。"
+    ],
+    "summary": [
+      "每类的汇总比例、有效分母及已报告的区间。",
+      "各类别所占比例和估计精度如何？",
+      "每行一个类别，点标比例、横线标已有区间。"
+    ]
+  }
+};
+function showPlot() {
+  const question = document.getElementById('question').value;
+  const relation = document.getElementById('relation').value;
+  const p = plots[question][relation];
+  const [data, concept, encoding] = plotReadings[question][relation];
+  document.getElementById('plot-data').textContent = data;
+  document.getElementById('plot-concept').textContent = concept;
+  document.getElementById('plot-encoding').textContent = encoding;
+  document.getElementById('recommend-title').textContent = p.title;
+  document.getElementById('recommend-description').textContent = p.description;
+  const list = document.getElementById('recommend-checks');
+  list.replaceChildren(...p.checks.map(check => {
+    const item = document.createElement('li');
+    item.textContent = check;
+    return item;
+  }));
+  const axes = p.kind === 'summarytable' ? '' : '<path d="M20 10v78h127" stroke="#a7bcb0" fill="none"/>';
+  const chart = document.getElementById('chart');
+  chart.innerHTML = axes + art[p.kind];
+}
 document.getElementById('question').addEventListener('change',showPlot);document.getElementById('relation').addEventListener('change',showPlot);
 const flows={observational:['观察性研究：对象纳入与分析','Assessed / Recruited → Included → Analyzed。筛选时排除的对象及原因单列为分支；按实际稿件决定是否显示随访。'],trial:['随机对照试验：从筛选到分析','Assessed for eligibility → Randomized → Allocation → Follow-up → Analysis。筛选时排除的对象及原因单列为分支；标明各干预组人数。'],review:['系统综述 / 元分析：文献筛选','Records identified → Records screened → Full-text assessed → Studies included。Duplicates removed 及各筛选阶段排除的记录或报告单列为分支；注明排除原因，区分 records、reports 和 studies 的计数单位。'],casecontrol:['病例对照：病例与对照来源','分别说明 cases 与 controls 的来源、筛选和人数，再连接到分析。'],unclear:['设计待核实','先根据稿件确认研究设计；信息不足时采用保守的观察性表达，不预设随机分组。']};
 function showFlow(){const d=document.getElementById('design').value,m=document.getElementById('measurement').value;document.getElementById('flow-title').textContent=flows[d][0];document.getElementById('flow-text').textContent=flows[d][1];document.getElementById('panel-text').textContent=d==='review'?'按文献检索、筛选和分析的实际步骤决定面板；研究记录与纳入研究分别计数。':m==='simple'?'单次或双次测量可先用 A 纳入流程和 B 数据处理；分析步骤少时不必另加 C。':m==='repeated'?'可按稿件使用 A 纳入流程、B 测量结构和 C 分析流程；呈现真实层级和完成率分母。':'先核对测量次数及数据处理步骤，再决定是否需要测量结构或独立分析面板。'}
