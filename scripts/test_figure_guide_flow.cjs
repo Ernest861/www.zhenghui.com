@@ -2,6 +2,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const vm = require('node:vm');
 const html = fs.readFileSync(process.argv[2] || 'static/tools/figure-guide.html', 'utf8');
+assert.match(html, /href="\/tools\/figure-guide-assets\/case-control-figure1\.pptx"[^>]*download/, 'case-control template download must be available');
 const initial = html.match(/<p id="flow-text">([^<]*)<\/p>/);
 assert.ok(initial, 'default flow must exist');
 function checkMainPath(text, label) {
